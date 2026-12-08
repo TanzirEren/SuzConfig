@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SuzConfig</string>
+    <string name="subtitle">Suzume Config Generator</string>
+    <string name="label_bot_token">Bot Token</string>
+    <string name="label_channel_id">Channel ID</string>
+    <string name="label_admin_id">Admin ID</string>
+    <string name="btn_generate">Generate app.dat</string>
+    <string name="btn_download">Download</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_decode">Decode app.dat</string>
+    <string name="btn_clear">Clear All</string>
+</resources>

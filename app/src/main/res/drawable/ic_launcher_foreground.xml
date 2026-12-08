@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Lock body -->
+    <path
+        android:fillColor="#2D3561"
+        android:pathData="M38,52 L38,72 Q38,76 42,76 L66,76 Q70,76 70,72 L70,52 Q70,48 66,48 L42,48 Q38,48 38,52 Z" />
+
+    <!-- Lock shackle -->
+    <path
+        android:strokeColor="#2D3561"
+        android:strokeWidth="4"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M44,48 L44,40 Q44,30 54,30 Q64,30 64,40 L64,48" />
+
+    <!-- Lock keyhole -->
+    <path
+        android:fillColor="#E0E5EC"
+        android:pathData="M54,58 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M54,62 L54,70" />
+    <path
+        android:strokeColor="#E0E5EC"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M54,62 L54,70" />
+
+    <!-- Circuit lines — left -->
+    <path
+        android:strokeColor="#2D3561"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M24,54 L34,54" />
+    <path
+        android:strokeColor="#2D3561"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M20,62 L34,62" />
+    <path
+        android:strokeColor="#2D3561"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M24,70 L34,70" />
+
+    <!-- Circuit dot left -->
+    <circle
+        android:fillColor="#2D3561"
+        android:cx="22"
+        android:cy="54"
+        android:r="2.5" />
+    <circle
+        android:fillColor="#2D3561"
+        android:cx="18"
+        android:cy="62"
+        android:r="2.5" />
+    <circle
+        android:fillColor="#2D3561"
+        android:cx="22"
+        android:cy="70"
+        android:r="2.5" />
+
+    <!-- Circuit lines — right -->
+    <path
+        android:strokeColor="#2D3561"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M74,54 L84,54" />
+    <path
+        android:strokeColor="#2D3561"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M74,62 L88,62" />
+    <path
+        android:strokeColor="#2D3561"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M74,70 L84,70" />
+
+    <!-- Circuit dot right -->
+    <circle
+        android:fillColor="#2D3561"
+        android:cx="86"
+        android:cy="54"
+        android:r="2.5" />
+    <circle
+        android:fillColor="#2D3561"
+        android:cx="90"
+        android:cy="62"
+        android:r="2.5" />
+    <circle
+        android:fillColor="#2D3561"
+        android:cx="86"
+        android:cy="70"
+        android:r="2.5" />
+
+</vector>

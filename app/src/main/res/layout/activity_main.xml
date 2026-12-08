@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/neu_bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SuzConfig"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="@color/neu_text_primary"
+            android:gravity="center"
+            android:layout_marginTop="16dp" />
+
+        <!-- Subtitle -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Suzume Config Generator"
+            android:textSize="14sp"
+            android:textColor="@color/neu_text_secondary"
+            android:gravity="center"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="28dp" />
+
+        <!-- Bot Token Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_neumorphic_raised"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Bot Token"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/neu_text_secondary"
+                    android:letterSpacing="0.1" />
+
+                <Button
+                    android:id="@+id/btn_copy_token"
+                    android:layout_width="wrap_content"
+                    android:layout_height="28dp"
+                    android:text="COPY"
+                    android:textSize="10sp"
+                    android:background="@drawable/bg_button_small"
+                    android:textColor="@color/neu_text_secondary"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp" />
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/et_bot_token"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_neumorphic_pressed"
+                android:padding="12dp"
+                android:hint="1234567890:ABCdef..."
+                android:textSize="14sp"
+                android:textColor="@color/neu_text_primary"
+                android:textColorHint="@color/neu_hint"
+                android:inputType="text"
+                android:singleLine="true"
+                android:fontFamily="monospace" />
+        </LinearLayout>
+
+        <!-- Channel ID Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_neumorphic_raised"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Channel ID"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/neu_text_secondary"
+                    android:letterSpacing="0.1" />
+
+                <Button
+                    android:id="@+id/btn_copy_channel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="28dp"
+                    android:text="COPY"
+                    android:textSize="10sp"
+                    android:background="@drawable/bg_button_small"
+                    android:textColor="@color/neu_text_secondary"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp" />
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/et_channel_id"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_neumorphic_pressed"
+                android:padding="12dp"
+                android:hint="-100123456789 or @channel"
+                android:textSize="14sp"
+                android:textColor="@color/neu_text_primary"
+                android:textColorHint="@color/neu_hint"
+                android:inputType="text"
+                android:singleLine="true"
+                android:fontFamily="monospace" />
+        </LinearLayout>
+
+        <!-- Admin ID Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_neumorphic_raised"
+            android:padding="16dp"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Admin ID"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/neu_text_secondary"
+                    android:letterSpacing="0.1" />
+
+                <Button
+                    android:id="@+id/btn_copy_admin"
+                    android:layout_width="wrap_content"
+                    android:layout_height="28dp"
+                    android:text="COPY"
+                    android:textSize="10sp"
+                    android:background="@drawable/bg_button_small"
+                    android:textColor="@color/neu_text_secondary"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp" />
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/et_admin_id"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_neumorphic_pressed"
+                android:padding="12dp"
+                android:hint="123456789"
+                android:textSize="14sp"
+                android:textColor="@color/neu_text_primary"
+                android:textColorHint="@color/neu_hint"
+                android:inputType="number"
+                android:singleLine="true"
+                android:fontFamily="monospace" />
+        </LinearLayout>
+
+        <!-- Generate Button -->
+        <Button
+            android:id="@+id/btn_generate"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Generate app.dat"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/neu_text_primary"
+            android:background="@drawable/bg_button_neumorphic"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Status -->
+        <TextView
+            android:id="@+id/tv_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_marginBottom="8dp"
+            android:minHeight="20dp" />
+
+        <!-- Last Saved -->
+        <TextView
+            android:id="@+id/tv_last_saved"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="12sp"
+            android:textColor="@color/neu_text_secondary"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone" />
+
+        <!-- Download + Share Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <Button
+                android:id="@+id/btn_download"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Download"
+                android:textSize="14sp"
+                android:textColor="@color/neu_text_secondary"
+                android:background="@drawable/bg_button_neumorphic"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btn_share"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Share"
+                android:textSize="14sp"
+                android:textColor="@color/neu_text_secondary"
+                android:background="@drawable/bg_button_neumorphic"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <!-- Decode + Clear Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp">
+
+            <Button
+                android:id="@+id/btn_decode"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Decode app.dat"
+                android:textSize="13sp"
+                android:textColor="@color/neu_text_secondary"
+                android:background="@drawable/bg_button_neumorphic"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btn_clear"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="Clear All"
+                android:textSize="13sp"
+                android:textColor="@color/neu_text_secondary"
+                android:background="@drawable/bg_button_neumorphic"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

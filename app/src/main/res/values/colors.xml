@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Neumorphic Light -->
+    <color name="neu_bg">#E0E5EC</color>
+    <color name="neu_shadow_dark">#A3B1C6</color>
+    <color name="neu_shadow_light">#FFFFFF</color>
+    <color name="neu_text_primary">#2D3561</color>
+    <color name="neu_text_secondary">#6B7A99</color>
+    <color name="neu_hint">#AAB4C8</color>
+    <color name="neu_accent">#2D3561</color>
+
+    <!-- Status colors -->
+    <color name="success_green">#27AE60</color>
+    <color name="error_red">#E74C3C</color>
+
+    <!-- Dark Mode Neumorphic -->
+    <color name="neu_bg_dark">#1E1E2E</color>
+    <color name="neu_shadow_dark_dm">#14141F</color>
+    <color name="neu_shadow_light_dm">#28283E</color>
+    <color name="neu_text_primary_dark">#CDD6F4</color>
+    <color name="neu_text_secondary_dark">#A6ADC8</color>
+</resources>
